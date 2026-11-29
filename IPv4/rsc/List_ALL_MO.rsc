@@ -6,6 +6,7 @@ add address=45.64.20.0/22 comment="" disabled=no list=List_ALL_MO
 add address=45.123.200.0/22 comment="" disabled=no list=List_ALL_MO
 add address=60.246.0.0/16 comment="" disabled=no list=List_ALL_MO
 add address=74.119.64.0/21 comment="" disabled=no list=List_ALL_MO
+add address=82.152.142.0/24 comment="" disabled=no list=List_ALL_MO
 add address=103.5.218.0/23 comment="" disabled=no list=List_ALL_MO
 add address=103.88.176.0/22 comment="" disabled=no list=List_ALL_MO
 add address=103.96.60.0/22 comment="" disabled=no list=List_ALL_MO

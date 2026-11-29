@@ -439,6 +439,7 @@ add address=103.197.158.0/24 comment="" disabled=no list=List_ALL_TW
 add address=103.197.172.0/22 comment="" disabled=no list=List_ALL_TW
 add address=103.198.152.0/23 comment="" disabled=no list=List_ALL_TW
 add address=103.200.0.0/22 comment="" disabled=no list=List_ALL_TW
+add address=103.205.87.0/24 comment="" disabled=no list=List_ALL_TW
 add address=103.208.196.0/23 comment="" disabled=no list=List_ALL_TW
 add address=103.220.218.0/23 comment="" disabled=no list=List_ALL_TW
 add address=103.222.248.0/22 comment="" disabled=no list=List_ALL_TW

@@ -289,6 +289,7 @@ add address=2a0f:607:1054::/48 comment="" disabled=no list=List_ALL_TW
 add address=2a0f:607:1072::/48 comment="" disabled=no list=List_ALL_TW
 add address=2a0f:607:1100::/44 comment="" disabled=no list=List_ALL_TW
 add address=2a0f:607:1500::/44 comment="" disabled=no list=List_ALL_TW
+add address=2a0f:1cc6:b240::/44 comment="" disabled=no list=List_ALL_TW
 add address=2a0f:5707:ffa0::/45 comment="" disabled=no list=List_ALL_TW
 add address=2a0f:5707:ffe0::/48 comment="" disabled=no list=List_ALL_TW
 add address=2a0f:5707:fff2::/48 comment="" disabled=no list=List_ALL_TW
