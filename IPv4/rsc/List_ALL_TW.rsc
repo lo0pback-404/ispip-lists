@@ -184,6 +184,7 @@ add address=81.168.79.0/24 comment="" disabled=no list=List_ALL_TW
 add address=82.26.129.0/24 comment="" disabled=no list=List_ALL_TW
 add address=82.29.52.0/24 comment="" disabled=no list=List_ALL_TW
 add address=82.47.18.0/24 comment="" disabled=no list=List_ALL_TW
+add address=84.75.55.0/24 comment="" disabled=no list=List_ALL_TW
 add address=84.75.217.0/24 comment="" disabled=no list=List_ALL_TW
 add address=85.113.86.0/23 comment="" disabled=no list=List_ALL_TW
 add address=85.209.230.0/24 comment="" disabled=no list=List_ALL_TW
