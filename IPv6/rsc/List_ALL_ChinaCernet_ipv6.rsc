@@ -59,7 +59,15 @@ add address=240a:a838::/29 comment="" disabled=no list=List_ALL_ChinaCernet
 add address=240a:a840::/26 comment="" disabled=no list=List_ALL_ChinaCernet
 add address=240a:a880::/25 comment="" disabled=no list=List_ALL_ChinaCernet
 add address=240a:a900::/24 comment="" disabled=no list=List_ALL_ChinaCernet
-add address=240a:aa00::/23 comment="" disabled=no list=List_ALL_ChinaCernet
+add address=240a:aa00::/24 comment="" disabled=no list=List_ALL_ChinaCernet
+add address=240a:ab00::/29 comment="" disabled=no list=List_ALL_ChinaCernet
+add address=240a:ab08::/30 comment="" disabled=no list=List_ALL_ChinaCernet
+add address=240a:ab0c::/31 comment="" disabled=no list=List_ALL_ChinaCernet
+add address=240a:ab0e::/32 comment="" disabled=no list=List_ALL_ChinaCernet
+add address=240a:ab10::/28 comment="" disabled=no list=List_ALL_ChinaCernet
+add address=240a:ab20::/27 comment="" disabled=no list=List_ALL_ChinaCernet
+add address=240a:ab40::/26 comment="" disabled=no list=List_ALL_ChinaCernet
+add address=240a:ab80::/25 comment="" disabled=no list=List_ALL_ChinaCernet
 add address=240a:ac00::/22 comment="" disabled=no list=List_ALL_ChinaCernet
 add address=240b:e001::/32 comment="" disabled=no list=List_ALL_ChinaCernet
 add address=240b:e002::/31 comment="" disabled=no list=List_ALL_ChinaCernet

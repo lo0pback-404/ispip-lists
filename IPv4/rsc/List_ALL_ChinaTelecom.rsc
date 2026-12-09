@@ -707,6 +707,7 @@ add address=113.24.0.0/14 comment="" disabled=no list=List_ALL_ChinaTelecom
 add address=113.31.96.0/19 comment="" disabled=no list=List_ALL_ChinaTelecom
 add address=113.31.144.0/20 comment="" disabled=no list=List_ALL_ChinaTelecom
 add address=113.31.160.0/19 comment="" disabled=no list=List_ALL_ChinaTelecom
+add address=113.31.192.0/20 comment="" disabled=no list=List_ALL_ChinaTelecom
 add address=113.48.127.0/24 comment="" disabled=no list=List_ALL_ChinaTelecom
 add address=113.59.224.0/22 comment="" disabled=no list=List_ALL_ChinaTelecom
 add address=113.62.0.0/15 comment="" disabled=no list=List_ALL_ChinaTelecom

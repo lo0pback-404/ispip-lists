@@ -39,6 +39,7 @@ add address=2403:a200:a1ff::/48 comment="" disabled=no list=List_ALL_ChinaUnicom
 add address=2403:a200:a2ff::/48 comment="" disabled=no list=List_ALL_ChinaUnicom
 add address=2403:a200:a3ff::/48 comment="" disabled=no list=List_ALL_ChinaUnicom
 add address=2403:e7c0:3::/48 comment="" disabled=no list=List_ALL_ChinaUnicom
+add address=2404:4540::/48 comment="" disabled=no list=List_ALL_ChinaUnicom
 add address=2404:6500:dcb3::/48 comment="" disabled=no list=List_ALL_ChinaUnicom
 add address=2404:7600:101::/48 comment="" disabled=no list=List_ALL_ChinaUnicom
 add address=2404:c940::/48 comment="" disabled=no list=List_ALL_ChinaUnicom
