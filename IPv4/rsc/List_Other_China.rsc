@@ -373,7 +373,6 @@ add address=49.4.126.0/24 comment="" disabled=no list=List_Other_China
 add address=49.210.0.0/15 comment="" disabled=no list=List_Other_China
 add address=49.232.0.0/14 comment="" disabled=no list=List_Other_China
 add address=49.239.192.0/18 comment="" disabled=no list=List_Other_China
-add address=50.114.243.0/24 comment="" disabled=no list=List_Other_China
 add address=52.80.0.0/15 comment="" disabled=no list=List_Other_China
 add address=52.82.0.0/17 comment="" disabled=no list=List_Other_China
 add address=52.82.128.0/23 comment="" disabled=no list=List_Other_China
@@ -621,6 +620,7 @@ add address=103.40.174.0/23 comment="" disabled=no list=List_Other_China
 add address=103.41.1.0/24 comment="" disabled=no list=List_Other_China
 add address=103.41.3.0/24 comment="" disabled=no list=List_Other_China
 add address=103.41.116.0/22 comment="" disabled=no list=List_Other_China
+add address=103.41.165.0/24 comment="" disabled=no list=List_Other_China
 add address=103.42.76.0/22 comment="" disabled=no list=List_Other_China
 add address=103.43.132.0/24 comment="" disabled=no list=List_Other_China
 add address=103.43.134.0/23 comment="" disabled=no list=List_Other_China
@@ -970,6 +970,7 @@ add address=114.60.0.0/14 comment="" disabled=no list=List_Other_China
 add address=114.66.64.0/24 comment="" disabled=no list=List_Other_China
 add address=114.66.72.0/21 comment="" disabled=no list=List_Other_China
 add address=114.67.128.0/17 comment="" disabled=no list=List_Other_China
+add address=114.110.112.0/22 comment="" disabled=no list=List_Other_China
 add address=114.112.136.0/21 comment="" disabled=no list=List_Other_China
 add address=114.112.144.0/21 comment="" disabled=no list=List_Other_China
 add address=114.113.64.0/22 comment="" disabled=no list=List_Other_China
@@ -2010,8 +2011,7 @@ add address=218.240.168.0/22 comment="" disabled=no list=List_Other_China
 add address=218.240.180.0/23 comment="" disabled=no list=List_Other_China
 add address=218.240.183.0/24 comment="" disabled=no list=List_Other_China
 add address=218.241.96.0/20 comment="" disabled=no list=List_Other_China
-add address=218.241.113.0/24 comment="" disabled=no list=List_Other_China
-add address=218.241.114.0/23 comment="" disabled=no list=List_Other_China
+add address=218.241.112.0/22 comment="" disabled=no list=List_Other_China
 add address=218.241.116.0/23 comment="" disabled=no list=List_Other_China
 add address=218.241.118.0/24 comment="" disabled=no list=List_Other_China
 add address=218.241.121.0/24 comment="" disabled=no list=List_Other_China
