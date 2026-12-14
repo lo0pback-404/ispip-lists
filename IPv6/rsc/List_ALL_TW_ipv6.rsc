@@ -69,7 +69,7 @@ add address=2401:af20:1a30::/48 comment="" disabled=no list=List_ALL_TW
 add address=2401:af20:1a3b::/48 comment="" disabled=no list=List_ALL_TW
 add address=2401:af20:1a3f::/48 comment="" disabled=no list=List_ALL_TW
 add address=2401:af20:1ad1::/48 comment="" disabled=no list=List_ALL_TW
-add address=2401:af20:1ad2::/47 comment="" disabled=no list=List_ALL_TW
+add address=2401:af20:1ad2::/48 comment="" disabled=no list=List_ALL_TW
 add address=2401:af20:1ad4::/46 comment="" disabled=no list=List_ALL_TW
 add address=2401:af20:1ad8::/46 comment="" disabled=no list=List_ALL_TW
 add address=2401:af20:1adc::/48 comment="" disabled=no list=List_ALL_TW
