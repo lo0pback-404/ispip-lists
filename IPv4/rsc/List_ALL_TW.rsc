@@ -161,7 +161,7 @@ add address=61.64.64.0/18 comment="" disabled=no list=List_ALL_TW
 add address=61.64.128.0/17 comment="" disabled=no list=List_ALL_TW
 add address=61.65.0.0/17 comment="" disabled=no list=List_ALL_TW
 add address=61.65.128.0/18 comment="" disabled=no list=List_ALL_TW
-add address=61.65.192.0/19 comment="" disabled=no list=List_ALL_TW
+add address=61.65.192.0/20 comment="" disabled=no list=List_ALL_TW
 add address=61.65.232.0/21 comment="" disabled=no list=List_ALL_TW
 add address=61.65.240.0/20 comment="" disabled=no list=List_ALL_TW
 add address=61.66.0.0/16 comment="" disabled=no list=List_ALL_TW
