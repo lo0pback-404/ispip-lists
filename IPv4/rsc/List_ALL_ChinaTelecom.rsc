@@ -1275,9 +1275,6 @@ add address=180.184.160.0/20 comment="" disabled=no list=List_ALL_ChinaTelecom
 add address=180.184.176.0/21 comment="" disabled=no list=List_ALL_ChinaTelecom
 add address=180.184.184.0/22 comment="" disabled=no list=List_ALL_ChinaTelecom
 add address=180.184.224.0/19 comment="" disabled=no list=List_ALL_ChinaTelecom
-add address=180.186.38.0/23 comment="" disabled=no list=List_ALL_ChinaTelecom
-add address=180.186.40.0/22 comment="" disabled=no list=List_ALL_ChinaTelecom
-add address=180.186.44.0/24 comment="" disabled=no list=List_ALL_ChinaTelecom
 add address=180.188.16.0/20 comment="" disabled=no list=List_ALL_ChinaTelecom
 add address=180.188.32.0/20 comment="" disabled=no list=List_ALL_ChinaTelecom
 add address=180.210.213.0/24 comment="" disabled=no list=List_ALL_ChinaTelecom
