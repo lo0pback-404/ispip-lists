@@ -479,6 +479,7 @@ add address=2406:840:e620::/47 comment="" disabled=no list=List_Other_China
 add address=2406:840:e80f::/48 comment="" disabled=no list=List_Other_China
 add address=2406:840:eb00::/46 comment="" disabled=no list=List_Other_China
 add address=2406:840:eb04::/47 comment="" disabled=no list=List_Other_China
+add address=2406:840:eb07::/48 comment="" disabled=no list=List_Other_China
 add address=2406:840:eb08::/48 comment="" disabled=no list=List_Other_China
 add address=2406:840:eb0b::/48 comment="" disabled=no list=List_Other_China
 add address=2406:840:eb0f::/48 comment="" disabled=no list=List_Other_China
@@ -493,6 +494,7 @@ add address=2406:840:f380::/44 comment="" disabled=no list=List_Other_China
 add address=2406:840:f401::/48 comment="" disabled=no list=List_Other_China
 add address=2406:840:f402::/48 comment="" disabled=no list=List_Other_China
 add address=2406:840:f44f::/48 comment="" disabled=no list=List_Other_China
+add address=2406:840:f680::/44 comment="" disabled=no list=List_Other_China
 add address=2406:840:f889::/48 comment="" disabled=no list=List_Other_China
 add address=2406:840:fa01::/48 comment="" disabled=no list=List_Other_China
 add address=2406:840:fa60::/44 comment="" disabled=no list=List_Other_China
@@ -792,7 +794,6 @@ add address=2a0f:1cc5:4528::/46 comment="" disabled=no list=List_Other_China
 add address=2a0f:1cc5:4560::/44 comment="" disabled=no list=List_Other_China
 add address=2a0f:1cc5:45ff::/48 comment="" disabled=no list=List_Other_China
 add address=2a0f:1cc5:4600::/39 comment="" disabled=no list=List_Other_China
-add address=2a0f:1cc5:49f0::/48 comment="" disabled=no list=List_Other_China
 add address=2a0f:1cc5:57d0::/44 comment="" disabled=no list=List_Other_China
 add address=2a0f:1cc5:57e0::/44 comment="" disabled=no list=List_Other_China
 add address=2a0f:1cc5:57f9::/48 comment="" disabled=no list=List_Other_China
@@ -824,9 +825,7 @@ add address=2a0f:31c0::/32 comment="" disabled=no list=List_Other_China
 add address=2a0f:31c2::/32 comment="" disabled=no list=List_Other_China
 add address=2a0f:31c6::/32 comment="" disabled=no list=List_Other_China
 add address=2a0f:4684::/30 comment="" disabled=no list=List_Other_China
-add address=2a0f:6280:1400::/42 comment="" disabled=no list=List_Other_China
-add address=2a0f:6280:1450::/44 comment="" disabled=no list=List_Other_China
-add address=2a0f:6280:1460::/43 comment="" disabled=no list=List_Other_China
+add address=2a0f:6280:1400::/41 comment="" disabled=no list=List_Other_China
 add address=2a0f:6280:1480::/44 comment="" disabled=no list=List_Other_China
 add address=2a0f:6280:14a0::/44 comment="" disabled=no list=List_Other_China
 add address=2a0f:6280:7000::/38 comment="" disabled=no list=List_Other_China
@@ -869,6 +868,7 @@ add address=2a13:a5c5::/48 comment="" disabled=no list=List_Other_China
 add address=2a13:aac4:f000::/44 comment="" disabled=no list=List_Other_China
 add address=2a13:b487:1200::/42 comment="" disabled=no list=List_Other_China
 add address=2a13:e5c0:ee02::/48 comment="" disabled=no list=List_Other_China
+add address=2a14:4380::/32 comment="" disabled=no list=List_Other_China
 add address=2a14:5f04::/30 comment="" disabled=no list=List_Other_China
 add address=2a14:6783::/32 comment="" disabled=no list=List_Other_China
 add address=2a14:67c1:b500::/40 comment="" disabled=no list=List_Other_China
