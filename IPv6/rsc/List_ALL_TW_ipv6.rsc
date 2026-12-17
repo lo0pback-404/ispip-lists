@@ -91,6 +91,7 @@ add address=2401:f540:1::/48 comment="" disabled=no list=List_ALL_TW
 add address=2401:f540:3::/48 comment="" disabled=no list=List_ALL_TW
 add address=2401:f540:7::/48 comment="" disabled=no list=List_ALL_TW
 add address=2402:ae0::/32 comment="" disabled=no list=List_ALL_TW
+add address=2402:b20::/32 comment="" disabled=no list=List_ALL_TW
 add address=2402:ca0::/33 comment="" disabled=no list=List_ALL_TW
 add address=2402:2080::/32 comment="" disabled=no list=List_ALL_TW
 add address=2402:26e0::/32 comment="" disabled=no list=List_ALL_TW

@@ -424,7 +424,6 @@ add address=59.111.18.0/23 comment="" disabled=no list=List_Other_China
 add address=59.111.21.0/24 comment="" disabled=no list=List_Other_China
 add address=59.111.22.0/24 comment="" disabled=no list=List_Other_China
 add address=59.111.24.0/22 comment="" disabled=no list=List_Other_China
-add address=59.111.32.0/24 comment="" disabled=no list=List_Other_China
 add address=59.111.35.0/24 comment="" disabled=no list=List_Other_China
 add address=59.111.40.0/21 comment="" disabled=no list=List_Other_China
 add address=59.111.64.0/19 comment="" disabled=no list=List_Other_China
