@@ -258,8 +258,7 @@ add address=101.1.0.0/22 comment="" disabled=no list=List_ALL_ChinaTelecom
 add address=101.2.172.0/22 comment="" disabled=no list=List_ALL_ChinaTelecom
 add address=101.36.64.0/20 comment="" disabled=no list=List_ALL_ChinaTelecom
 add address=101.36.128.0/17 comment="" disabled=no list=List_ALL_ChinaTelecom
-add address=101.39.0.0/16 comment="" disabled=no list=List_ALL_ChinaTelecom
-add address=101.40.0.0/16 comment="" disabled=no list=List_ALL_ChinaTelecom
+add address=101.39.224.0/20 comment="" disabled=no list=List_ALL_ChinaTelecom
 add address=101.49.148.0/23 comment="" disabled=no list=List_ALL_ChinaTelecom
 add address=101.50.8.0/21 comment="" disabled=no list=List_ALL_ChinaTelecom
 add address=101.50.56.0/22 comment="" disabled=no list=List_ALL_ChinaTelecom
@@ -819,7 +818,6 @@ add address=116.199.110.0/23 comment="" disabled=no list=List_ALL_ChinaTelecom
 add address=116.207.0.0/16 comment="" disabled=no list=List_ALL_ChinaTelecom
 add address=116.208.0.0/14 comment="" disabled=no list=List_ALL_ChinaTelecom
 add address=116.224.0.0/12 comment="" disabled=no list=List_ALL_ChinaTelecom
-add address=116.242.0.0/16 comment="" disabled=no list=List_ALL_ChinaTelecom
 add address=116.246.0.0/15 comment="" disabled=no list=List_ALL_ChinaTelecom
 add address=116.248.0.0/15 comment="" disabled=no list=List_ALL_ChinaTelecom
 add address=116.252.0.0/15 comment="" disabled=no list=List_ALL_ChinaTelecom
@@ -943,7 +941,6 @@ add address=118.242.40.0/24 comment="" disabled=no list=List_ALL_ChinaTelecom
 add address=118.244.0.0/21 comment="" disabled=no list=List_ALL_ChinaTelecom
 add address=118.244.192.0/19 comment="" disabled=no list=List_ALL_ChinaTelecom
 add address=118.244.224.0/20 comment="" disabled=no list=List_ALL_ChinaTelecom
-add address=118.247.0.0/16 comment="" disabled=no list=List_ALL_ChinaTelecom
 add address=118.248.0.0/13 comment="" disabled=no list=List_ALL_ChinaTelecom
 add address=119.0.0.0/15 comment="" disabled=no list=List_ALL_ChinaTelecom
 add address=119.15.136.0/23 comment="" disabled=no list=List_ALL_ChinaTelecom
@@ -1122,10 +1119,8 @@ add address=124.72.0.0/13 comment="" disabled=no list=List_ALL_ChinaTelecom
 add address=124.112.0.0/13 comment="" disabled=no list=List_ALL_ChinaTelecom
 add address=124.126.0.0/15 comment="" disabled=no list=List_ALL_ChinaTelecom
 add address=124.172.0.0/15 comment="" disabled=no list=List_ALL_ChinaTelecom
-add address=124.193.0.0/16 comment="" disabled=no list=List_ALL_ChinaTelecom
 add address=124.202.128.0/19 comment="" disabled=no list=List_ALL_ChinaTelecom
 add address=124.203.176.0/20 comment="" disabled=no list=List_ALL_ChinaTelecom
-add address=124.206.0.0/16 comment="" disabled=no list=List_ALL_ChinaTelecom
 add address=124.224.0.0/12 comment="" disabled=no list=List_ALL_ChinaTelecom
 add address=124.243.192.0/18 comment="" disabled=no list=List_ALL_ChinaTelecom
 add address=124.248.64.0/18 comment="" disabled=no list=List_ALL_ChinaTelecom

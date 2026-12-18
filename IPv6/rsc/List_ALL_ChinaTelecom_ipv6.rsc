@@ -75,7 +75,6 @@ add address=2403:1ec0:1600::/48 comment="" disabled=no list=List_ALL_ChinaTeleco
 add address=2403:1ec0:1610::/48 comment="" disabled=no list=List_ALL_ChinaTelecom
 add address=2403:4280::/47 comment="" disabled=no list=List_ALL_ChinaTelecom
 add address=2403:5c80::/48 comment="" disabled=no list=List_ALL_ChinaTelecom
-add address=2403:8080:101::/48 comment="" disabled=no list=List_ALL_ChinaTelecom
 add address=2403:9b00:2400::/48 comment="" disabled=no list=List_ALL_ChinaTelecom
 add address=2403:a100::/48 comment="" disabled=no list=List_ALL_ChinaTelecom
 add address=2403:a140:10::/48 comment="" disabled=no list=List_ALL_ChinaTelecom

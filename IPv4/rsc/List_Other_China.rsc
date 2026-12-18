@@ -928,8 +928,7 @@ add address=111.235.180.0/23 comment="" disabled=no list=List_Other_China
 add address=111.235.182.0/24 comment="" disabled=no list=List_Other_China
 add address=112.74.0.0/16 comment="" disabled=no list=List_Other_China
 add address=112.124.0.0/14 comment="" disabled=no list=List_Other_China
-add address=113.31.208.0/20 comment="" disabled=no list=List_Other_China
-add address=113.31.224.0/19 comment="" disabled=no list=List_Other_China
+add address=113.31.192.0/18 comment="" disabled=no list=List_Other_China
 add address=113.44.0.0/16 comment="" disabled=no list=List_Other_China
 add address=113.45.0.0/18 comment="" disabled=no list=List_Other_China
 add address=113.45.64.0/19 comment="" disabled=no list=List_Other_China

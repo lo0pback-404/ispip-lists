@@ -5,6 +5,7 @@ add address=1.64.0.0/15 comment="" disabled=no list=List_ALL_HK
 add address=1.178.32.0/19 comment="" disabled=no list=List_ALL_HK
 add address=2.26.152.0/24 comment="" disabled=no list=List_ALL_HK
 add address=2.26.156.0/24 comment="" disabled=no list=List_ALL_HK
+add address=2.27.3.0/24 comment="" disabled=no list=List_ALL_HK
 add address=2.27.125.0/24 comment="" disabled=no list=List_ALL_HK
 add address=2.27.134.0/23 comment="" disabled=no list=List_ALL_HK
 add address=2.27.148.0/24 comment="" disabled=no list=List_ALL_HK
@@ -256,8 +257,8 @@ add address=31.56.48.0/24 comment="" disabled=no list=List_ALL_HK
 add address=31.56.113.0/24 comment="" disabled=no list=List_ALL_HK
 add address=31.56.117.0/24 comment="" disabled=no list=List_ALL_HK
 add address=31.56.146.0/24 comment="" disabled=no list=List_ALL_HK
+add address=31.56.161.0/24 comment="" disabled=no list=List_ALL_HK
 add address=31.56.176.0/22 comment="" disabled=no list=List_ALL_HK
-add address=31.56.192.0/24 comment="" disabled=no list=List_ALL_HK
 add address=31.56.196.0/23 comment="" disabled=no list=List_ALL_HK
 add address=31.56.204.0/23 comment="" disabled=no list=List_ALL_HK
 add address=31.56.206.0/24 comment="" disabled=no list=List_ALL_HK
@@ -345,7 +346,6 @@ add address=37.123.196.0/23 comment="" disabled=no list=List_ALL_HK
 add address=37.128.250.0/24 comment="" disabled=no list=List_ALL_HK
 add address=37.153.152.0/24 comment="" disabled=no list=List_ALL_HK
 add address=37.202.207.0/24 comment="" disabled=no list=List_ALL_HK
-add address=37.202.217.0/24 comment="" disabled=no list=List_ALL_HK
 add address=38.6.192.0/23 comment="" disabled=no list=List_ALL_HK
 add address=38.11.166.0/24 comment="" disabled=no list=List_ALL_HK
 add address=38.12.248.0/21 comment="" disabled=no list=List_ALL_HK
@@ -907,7 +907,7 @@ add address=45.136.174.0/24 comment="" disabled=no list=List_ALL_HK
 add address=45.137.180.0/22 comment="" disabled=no list=List_ALL_HK
 add address=45.138.12.0/24 comment="" disabled=no list=List_ALL_HK
 add address=45.140.59.0/24 comment="" disabled=no list=List_ALL_HK
-add address=45.140.236.0/23 comment="" disabled=no list=List_ALL_HK
+add address=45.140.237.0/24 comment="" disabled=no list=List_ALL_HK
 add address=45.140.238.0/24 comment="" disabled=no list=List_ALL_HK
 add address=45.141.44.0/22 comment="" disabled=no list=List_ALL_HK
 add address=45.141.68.0/22 comment="" disabled=no list=List_ALL_HK
@@ -1262,6 +1262,7 @@ add address=46.249.108.0/24 comment="" disabled=no list=List_ALL_HK
 add address=46.250.160.0/19 comment="" disabled=no list=List_ALL_HK
 add address=49.0.192.0/18 comment="" disabled=no list=List_ALL_HK
 add address=49.128.68.0/24 comment="" disabled=no list=List_ALL_HK
+add address=49.128.199.0/24 comment="" disabled=no list=List_ALL_HK
 add address=49.128.209.0/24 comment="" disabled=no list=List_ALL_HK
 add address=49.128.212.0/24 comment="" disabled=no list=List_ALL_HK
 add address=49.128.216.0/24 comment="" disabled=no list=List_ALL_HK
@@ -1281,9 +1282,7 @@ add address=51.194.160.0/23 comment="" disabled=no list=List_ALL_HK
 add address=51.194.162.0/24 comment="" disabled=no list=List_ALL_HK
 add address=51.194.167.0/24 comment="" disabled=no list=List_ALL_HK
 add address=51.194.255.0/24 comment="" disabled=no list=List_ALL_HK
-add address=51.241.16.0/23 comment="" disabled=no list=List_ALL_HK
 add address=51.241.42.0/23 comment="" disabled=no list=List_ALL_HK
-add address=51.241.60.0/23 comment="" disabled=no list=List_ALL_HK
 add address=51.241.80.0/24 comment="" disabled=no list=List_ALL_HK
 add address=51.241.92.0/24 comment="" disabled=no list=List_ALL_HK
 add address=52.128.224.0/21 comment="" disabled=no list=List_ALL_HK
@@ -1677,7 +1676,6 @@ add address=82.29.75.0/24 comment="" disabled=no list=List_ALL_HK
 add address=82.38.35.0/24 comment="" disabled=no list=List_ALL_HK
 add address=82.38.38.0/23 comment="" disabled=no list=List_ALL_HK
 add address=82.38.42.0/23 comment="" disabled=no list=List_ALL_HK
-add address=82.38.76.0/22 comment="" disabled=no list=List_ALL_HK
 add address=82.38.116.0/22 comment="" disabled=no list=List_ALL_HK
 add address=82.38.168.0/24 comment="" disabled=no list=List_ALL_HK
 add address=82.38.183.0/24 comment="" disabled=no list=List_ALL_HK
@@ -1854,6 +1852,7 @@ add address=89.23.94.0/24 comment="" disabled=no list=List_ALL_HK
 add address=89.31.211.0/24 comment="" disabled=no list=List_ALL_HK
 add address=89.42.85.0/24 comment="" disabled=no list=List_ALL_HK
 add address=89.43.141.0/24 comment="" disabled=no list=List_ALL_HK
+add address=89.47.99.0/24 comment="" disabled=no list=List_ALL_HK
 add address=89.47.119.0/24 comment="" disabled=no list=List_ALL_HK
 add address=89.106.25.0/24 comment="" disabled=no list=List_ALL_HK
 add address=89.116.88.0/23 comment="" disabled=no list=List_ALL_HK
@@ -2881,7 +2880,6 @@ add address=103.211.198.0/24 comment="" disabled=no list=List_ALL_HK
 add address=103.211.228.0/22 comment="" disabled=no list=List_ALL_HK
 add address=103.211.236.0/24 comment="" disabled=no list=List_ALL_HK
 add address=103.211.244.0/22 comment="" disabled=no list=List_ALL_HK
-add address=103.212.32.0/23 comment="" disabled=no list=List_ALL_HK
 add address=103.212.56.0/22 comment="" disabled=no list=List_ALL_HK
 add address=103.212.96.0/22 comment="" disabled=no list=List_ALL_HK
 add address=103.212.228.0/22 comment="" disabled=no list=List_ALL_HK
@@ -3571,6 +3569,7 @@ add address=123.253.227.0/24 comment="" disabled=no list=List_ALL_HK
 add address=123.254.104.0/21 comment="" disabled=no list=List_ALL_HK
 add address=123.255.64.0/21 comment="" disabled=no list=List_ALL_HK
 add address=123.255.96.0/19 comment="" disabled=no list=List_ALL_HK
+add address=124.66.212.0/24 comment="" disabled=no list=List_ALL_HK
 add address=124.66.216.0/24 comment="" disabled=no list=List_ALL_HK
 add address=124.66.221.0/24 comment="" disabled=no list=List_ALL_HK
 add address=124.66.223.0/24 comment="" disabled=no list=List_ALL_HK
@@ -3637,6 +3636,7 @@ add address=128.121.16.0/23 comment="" disabled=no list=List_ALL_HK
 add address=128.121.28.0/23 comment="" disabled=no list=List_ALL_HK
 add address=128.241.220.0/23 comment="" disabled=no list=List_ALL_HK
 add address=128.241.228.0/23 comment="" disabled=no list=List_ALL_HK
+add address=128.241.241.0/24 comment="" disabled=no list=List_ALL_HK
 add address=128.241.248.0/21 comment="" disabled=no list=List_ALL_HK
 add address=128.242.126.0/23 comment="" disabled=no list=List_ALL_HK
 add address=128.242.183.0/24 comment="" disabled=no list=List_ALL_HK
@@ -4002,7 +4002,6 @@ add address=151.240.229.0/24 comment="" disabled=no list=List_ALL_HK
 add address=151.240.233.0/24 comment="" disabled=no list=List_ALL_HK
 add address=151.241.7.0/24 comment="" disabled=no list=List_ALL_HK
 add address=151.241.123.0/24 comment="" disabled=no list=List_ALL_HK
-add address=151.241.125.0/24 comment="" disabled=no list=List_ALL_HK
 add address=151.242.10.0/24 comment="" disabled=no list=List_ALL_HK
 add address=151.242.43.0/24 comment="" disabled=no list=List_ALL_HK
 add address=151.242.69.0/24 comment="" disabled=no list=List_ALL_HK
@@ -4082,6 +4081,7 @@ add address=153.52.64.0/24 comment="" disabled=no list=List_ALL_HK
 add address=153.76.226.0/24 comment="" disabled=no list=List_ALL_HK
 add address=153.79.80.0/21 comment="" disabled=no list=List_ALL_HK
 add address=153.79.88.0/23 comment="" disabled=no list=List_ALL_HK
+add address=153.92.40.0/24 comment="" disabled=no list=List_ALL_HK
 add address=153.92.180.0/24 comment="" disabled=no list=List_ALL_HK
 add address=153.254.119.0/24 comment="" disabled=no list=List_ALL_HK
 add address=154.3.169.0/24 comment="" disabled=no list=List_ALL_HK
@@ -4142,7 +4142,6 @@ add address=154.38.74.0/23 comment="" disabled=no list=List_ALL_HK
 add address=154.38.100.0/22 comment="" disabled=no list=List_ALL_HK
 add address=154.38.112.0/21 comment="" disabled=no list=List_ALL_HK
 add address=154.38.244.0/22 comment="" disabled=no list=List_ALL_HK
-add address=154.39.64.0/22 comment="" disabled=no list=List_ALL_HK
 add address=154.39.79.0/24 comment="" disabled=no list=List_ALL_HK
 add address=154.39.80.0/23 comment="" disabled=no list=List_ALL_HK
 add address=154.39.82.0/24 comment="" disabled=no list=List_ALL_HK
@@ -4177,7 +4176,6 @@ add address=154.64.226.0/23 comment="" disabled=no list=List_ALL_HK
 add address=154.72.40.0/22 comment="" disabled=no list=List_ALL_HK
 add address=154.72.45.0/24 comment="" disabled=no list=List_ALL_HK
 add address=154.72.46.0/24 comment="" disabled=no list=List_ALL_HK
-add address=154.80.0.0/17 comment="" disabled=no list=List_ALL_HK
 add address=154.80.128.0/19 comment="" disabled=no list=List_ALL_HK
 add address=154.80.160.0/20 comment="" disabled=no list=List_ALL_HK
 add address=154.80.192.0/18 comment="" disabled=no list=List_ALL_HK
@@ -4211,7 +4209,6 @@ add address=154.81.190.0/24 comment="" disabled=no list=List_ALL_HK
 add address=154.81.192.0/21 comment="" disabled=no list=List_ALL_HK
 add address=154.81.221.0/24 comment="" disabled=no list=List_ALL_HK
 add address=154.81.222.0/23 comment="" disabled=no list=List_ALL_HK
-add address=154.81.224.0/19 comment="" disabled=no list=List_ALL_HK
 add address=154.82.16.0/23 comment="" disabled=no list=List_ALL_HK
 add address=154.82.19.0/24 comment="" disabled=no list=List_ALL_HK
 add address=154.82.21.0/24 comment="" disabled=no list=List_ALL_HK
@@ -4337,7 +4334,7 @@ add address=154.91.136.0/23 comment="" disabled=no list=List_ALL_HK
 add address=154.91.138.0/24 comment="" disabled=no list=List_ALL_HK
 add address=154.91.144.0/23 comment="" disabled=no list=List_ALL_HK
 add address=154.91.157.0/24 comment="" disabled=no list=List_ALL_HK
-add address=154.91.160.0/21 comment="" disabled=no list=List_ALL_HK
+add address=154.91.166.0/23 comment="" disabled=no list=List_ALL_HK
 add address=154.91.201.0/24 comment="" disabled=no list=List_ALL_HK
 add address=154.91.202.0/23 comment="" disabled=no list=List_ALL_HK
 add address=154.92.0.0/24 comment="" disabled=no list=List_ALL_HK
@@ -4393,7 +4390,6 @@ add address=154.95.88.0/22 comment="" disabled=no list=List_ALL_HK
 add address=154.95.92.0/23 comment="" disabled=no list=List_ALL_HK
 add address=154.95.94.0/24 comment="" disabled=no list=List_ALL_HK
 add address=154.95.122.0/23 comment="" disabled=no list=List_ALL_HK
-add address=154.95.157.0/24 comment="" disabled=no list=List_ALL_HK
 add address=154.193.1.0/24 comment="" disabled=no list=List_ALL_HK
 add address=154.193.5.0/24 comment="" disabled=no list=List_ALL_HK
 add address=154.193.6.0/23 comment="" disabled=no list=List_ALL_HK
@@ -4514,7 +4510,6 @@ add address=154.198.40.0/22 comment="" disabled=no list=List_ALL_HK
 add address=154.198.48.0/21 comment="" disabled=no list=List_ALL_HK
 add address=154.198.58.0/24 comment="" disabled=no list=List_ALL_HK
 add address=154.198.60.0/24 comment="" disabled=no list=List_ALL_HK
-add address=154.198.64.0/18 comment="" disabled=no list=List_ALL_HK
 add address=154.198.164.0/24 comment="" disabled=no list=List_ALL_HK
 add address=154.198.175.0/24 comment="" disabled=no list=List_ALL_HK
 add address=154.198.184.0/23 comment="" disabled=no list=List_ALL_HK
@@ -4527,7 +4522,8 @@ add address=154.200.18.0/23 comment="" disabled=no list=List_ALL_HK
 add address=154.200.20.0/23 comment="" disabled=no list=List_ALL_HK
 add address=154.200.23.0/24 comment="" disabled=no list=List_ALL_HK
 add address=154.200.24.0/23 comment="" disabled=no list=List_ALL_HK
-add address=154.200.28.0/22 comment="" disabled=no list=List_ALL_HK
+add address=154.200.28.0/23 comment="" disabled=no list=List_ALL_HK
+add address=154.200.31.0/24 comment="" disabled=no list=List_ALL_HK
 add address=154.200.32.0/22 comment="" disabled=no list=List_ALL_HK
 add address=154.200.36.0/24 comment="" disabled=no list=List_ALL_HK
 add address=154.200.41.0/24 comment="" disabled=no list=List_ALL_HK
@@ -4725,8 +4721,6 @@ add address=154.218.4.0/22 comment="" disabled=no list=List_ALL_HK
 add address=154.218.8.0/22 comment="" disabled=no list=List_ALL_HK
 add address=154.218.12.0/23 comment="" disabled=no list=List_ALL_HK
 add address=154.218.14.0/24 comment="" disabled=no list=List_ALL_HK
-add address=154.218.91.0/24 comment="" disabled=no list=List_ALL_HK
-add address=154.218.96.0/22 comment="" disabled=no list=List_ALL_HK
 add address=154.218.128.0/18 comment="" disabled=no list=List_ALL_HK
 add address=154.219.0.0/24 comment="" disabled=no list=List_ALL_HK
 add address=154.219.2.0/23 comment="" disabled=no list=List_ALL_HK
@@ -4765,7 +4759,8 @@ add address=154.222.128.0/22 comment="" disabled=no list=List_ALL_HK
 add address=154.222.132.0/24 comment="" disabled=no list=List_ALL_HK
 add address=154.222.134.0/23 comment="" disabled=no list=List_ALL_HK
 add address=154.222.136.0/21 comment="" disabled=no list=List_ALL_HK
-add address=154.222.144.0/20 comment="" disabled=no list=List_ALL_HK
+add address=154.222.144.0/22 comment="" disabled=no list=List_ALL_HK
+add address=154.222.152.0/21 comment="" disabled=no list=List_ALL_HK
 add address=154.223.0.0/21 comment="" disabled=no list=List_ALL_HK
 add address=154.223.16.0/22 comment="" disabled=no list=List_ALL_HK
 add address=154.223.20.0/23 comment="" disabled=no list=List_ALL_HK
@@ -5020,8 +5015,6 @@ add address=156.233.205.0/24 comment="" disabled=no list=List_ALL_HK
 add address=156.233.206.0/23 comment="" disabled=no list=List_ALL_HK
 add address=156.234.0.0/16 comment="" disabled=no list=List_ALL_HK
 add address=156.235.28.0/23 comment="" disabled=no list=List_ALL_HK
-add address=156.235.196.0/22 comment="" disabled=no list=List_ALL_HK
-add address=156.235.224.0/24 comment="" disabled=no list=List_ALL_HK
 add address=156.236.16.0/24 comment="" disabled=no list=List_ALL_HK
 add address=156.236.64.0/21 comment="" disabled=no list=List_ALL_HK
 add address=156.236.72.0/22 comment="" disabled=no list=List_ALL_HK
@@ -5623,7 +5616,7 @@ add address=177.5.112.0/20 comment="" disabled=no list=List_ALL_HK
 add address=177.5.176.0/20 comment="" disabled=no list=List_ALL_HK
 add address=177.6.176.0/20 comment="" disabled=no list=List_ALL_HK
 add address=177.7.128.0/20 comment="" disabled=no list=List_ALL_HK
-add address=177.28.10.0/24 comment="" disabled=no list=List_ALL_HK
+add address=177.28.10.0/23 comment="" disabled=no list=List_ALL_HK
 add address=177.28.12.0/22 comment="" disabled=no list=List_ALL_HK
 add address=177.28.16.0/20 comment="" disabled=no list=List_ALL_HK
 add address=177.28.32.0/19 comment="" disabled=no list=List_ALL_HK
@@ -5651,8 +5644,7 @@ add address=177.29.204.0/22 comment="" disabled=no list=List_ALL_HK
 add address=177.29.228.0/22 comment="" disabled=no list=List_ALL_HK
 add address=177.29.244.0/24 comment="" disabled=no list=List_ALL_HK
 add address=177.29.246.0/24 comment="" disabled=no list=List_ALL_HK
-add address=177.29.249.0/24 comment="" disabled=no list=List_ALL_HK
-add address=177.29.250.0/23 comment="" disabled=no list=List_ALL_HK
+add address=177.29.248.0/22 comment="" disabled=no list=List_ALL_HK
 add address=177.111.32.0/19 comment="" disabled=no list=List_ALL_HK
 add address=177.111.64.0/19 comment="" disabled=no list=List_ALL_HK
 add address=177.111.96.0/21 comment="" disabled=no list=List_ALL_HK
@@ -5706,26 +5698,23 @@ add address=177.166.74.0/23 comment="" disabled=no list=List_ALL_HK
 add address=177.166.78.0/23 comment="" disabled=no list=List_ALL_HK
 add address=177.166.80.0/20 comment="" disabled=no list=List_ALL_HK
 add address=177.166.96.0/20 comment="" disabled=no list=List_ALL_HK
-add address=177.166.113.0/24 comment="" disabled=no list=List_ALL_HK
-add address=177.166.114.0/23 comment="" disabled=no list=List_ALL_HK
-add address=177.166.116.0/22 comment="" disabled=no list=List_ALL_HK
-add address=177.166.120.0/24 comment="" disabled=no list=List_ALL_HK
+add address=177.166.112.0/21 comment="" disabled=no list=List_ALL_HK
+add address=177.166.120.0/23 comment="" disabled=no list=List_ALL_HK
 add address=177.166.128.0/21 comment="" disabled=no list=List_ALL_HK
-add address=177.166.142.0/24 comment="" disabled=no list=List_ALL_HK
-add address=177.166.147.0/24 comment="" disabled=no list=List_ALL_HK
+add address=177.166.142.0/23 comment="" disabled=no list=List_ALL_HK
+add address=177.166.146.0/23 comment="" disabled=no list=List_ALL_HK
 add address=177.166.148.0/22 comment="" disabled=no list=List_ALL_HK
-add address=177.166.152.0/23 comment="" disabled=no list=List_ALL_HK
-add address=177.166.154.0/24 comment="" disabled=no list=List_ALL_HK
+add address=177.166.152.0/22 comment="" disabled=no list=List_ALL_HK
 add address=177.166.160.0/20 comment="" disabled=no list=List_ALL_HK
 add address=177.166.180.0/22 comment="" disabled=no list=List_ALL_HK
 add address=177.166.184.0/22 comment="" disabled=no list=List_ALL_HK
-add address=177.166.188.0/24 comment="" disabled=no list=List_ALL_HK
+add address=177.166.188.0/23 comment="" disabled=no list=List_ALL_HK
 add address=177.166.192.0/21 comment="" disabled=no list=List_ALL_HK
 add address=177.166.214.0/23 comment="" disabled=no list=List_ALL_HK
 add address=177.166.216.0/22 comment="" disabled=no list=List_ALL_HK
 add address=177.166.220.0/23 comment="" disabled=no list=List_ALL_HK
 add address=177.166.224.0/20 comment="" disabled=no list=List_ALL_HK
-add address=177.166.247.0/24 comment="" disabled=no list=List_ALL_HK
+add address=177.166.246.0/23 comment="" disabled=no list=List_ALL_HK
 add address=177.166.248.0/21 comment="" disabled=no list=List_ALL_HK
 add address=177.177.227.0/24 comment="" disabled=no list=List_ALL_HK
 add address=177.177.234.0/24 comment="" disabled=no list=List_ALL_HK
@@ -5992,16 +5981,20 @@ add address=185.175.210.0/23 comment="" disabled=no list=List_ALL_HK
 add address=185.177.237.0/24 comment="" disabled=no list=List_ALL_HK
 add address=185.178.72.0/22 comment="" disabled=no list=List_ALL_HK
 add address=185.179.218.0/23 comment="" disabled=no list=List_ALL_HK
+add address=185.181.112.0/24 comment="" disabled=no list=List_ALL_HK
 add address=185.184.42.0/24 comment="" disabled=no list=List_ALL_HK
 add address=185.185.40.0/23 comment="" disabled=no list=List_ALL_HK
 add address=185.187.237.0/24 comment="" disabled=no list=List_ALL_HK
 add address=185.187.238.0/24 comment="" disabled=no list=List_ALL_HK
 add address=185.190.25.0/24 comment="" disabled=no list=List_ALL_HK
 add address=185.190.81.0/24 comment="" disabled=no list=List_ALL_HK
+add address=185.190.237.0/24 comment="" disabled=no list=List_ALL_HK
+add address=185.190.238.0/24 comment="" disabled=no list=List_ALL_HK
 add address=185.192.22.0/24 comment="" disabled=no list=List_ALL_HK
 add address=185.193.152.0/22 comment="" disabled=no list=List_ALL_HK
 add address=185.196.97.0/24 comment="" disabled=no list=List_ALL_HK
 add address=185.198.104.0/22 comment="" disabled=no list=List_ALL_HK
+add address=185.199.71.0/24 comment="" disabled=no list=List_ALL_HK
 add address=185.200.198.0/23 comment="" disabled=no list=List_ALL_HK
 add address=185.200.209.0/24 comment="" disabled=no list=List_ALL_HK
 add address=185.200.210.0/23 comment="" disabled=no list=List_ALL_HK
@@ -6205,7 +6198,6 @@ add address=188.253.4.0/22 comment="" disabled=no list=List_ALL_HK
 add address=188.253.12.0/22 comment="" disabled=no list=List_ALL_HK
 add address=188.253.112.0/20 comment="" disabled=no list=List_ALL_HK
 add address=188.255.140.0/24 comment="" disabled=no list=List_ALL_HK
-add address=188.255.148.0/24 comment="" disabled=no list=List_ALL_HK
 add address=188.255.174.0/24 comment="" disabled=no list=List_ALL_HK
 add address=188.255.188.0/24 comment="" disabled=no list=List_ALL_HK
 add address=188.255.201.0/24 comment="" disabled=no list=List_ALL_HK
@@ -6248,17 +6240,14 @@ add address=191.133.70.0/23 comment="" disabled=no list=List_ALL_HK
 add address=191.133.72.0/22 comment="" disabled=no list=List_ALL_HK
 add address=191.133.76.0/23 comment="" disabled=no list=List_ALL_HK
 add address=191.133.80.0/20 comment="" disabled=no list=List_ALL_HK
-add address=191.133.98.0/23 comment="" disabled=no list=List_ALL_HK
 add address=191.133.103.0/24 comment="" disabled=no list=List_ALL_HK
 add address=191.133.104.0/22 comment="" disabled=no list=List_ALL_HK
 add address=191.133.108.0/23 comment="" disabled=no list=List_ALL_HK
 add address=191.133.110.0/24 comment="" disabled=no list=List_ALL_HK
 add address=191.133.112.0/20 comment="" disabled=no list=List_ALL_HK
-add address=191.133.128.0/22 comment="" disabled=no list=List_ALL_HK
 add address=191.133.132.0/24 comment="" disabled=no list=List_ALL_HK
 add address=191.133.136.0/21 comment="" disabled=no list=List_ALL_HK
 add address=191.133.144.0/24 comment="" disabled=no list=List_ALL_HK
-add address=191.133.148.0/22 comment="" disabled=no list=List_ALL_HK
 add address=191.133.152.0/21 comment="" disabled=no list=List_ALL_HK
 add address=191.133.160.0/21 comment="" disabled=no list=List_ALL_HK
 add address=191.133.170.0/23 comment="" disabled=no list=List_ALL_HK
@@ -6393,7 +6382,6 @@ add address=193.107.216.0/24 comment="" disabled=no list=List_ALL_HK
 add address=193.107.218.0/23 comment="" disabled=no list=List_ALL_HK
 add address=193.108.46.0/23 comment="" disabled=no list=List_ALL_HK
 add address=193.108.96.0/23 comment="" disabled=no list=List_ALL_HK
-add address=193.111.124.0/24 comment="" disabled=no list=List_ALL_HK
 add address=193.111.196.0/23 comment="" disabled=no list=List_ALL_HK
 add address=193.134.208.0/22 comment="" disabled=no list=List_ALL_HK
 add address=193.151.109.0/24 comment="" disabled=no list=List_ALL_HK
@@ -6506,7 +6494,6 @@ add address=198.59.162.0/23 comment="" disabled=no list=List_ALL_HK
 add address=198.65.208.0/20 comment="" disabled=no list=List_ALL_HK
 add address=198.68.128.0/19 comment="" disabled=no list=List_ALL_HK
 add address=198.69.64.0/19 comment="" disabled=no list=List_ALL_HK
-add address=198.89.114.0/23 comment="" disabled=no list=List_ALL_HK
 add address=198.138.81.0/24 comment="" disabled=no list=List_ALL_HK
 add address=198.138.84.0/23 comment="" disabled=no list=List_ALL_HK
 add address=198.138.87.0/24 comment="" disabled=no list=List_ALL_HK
