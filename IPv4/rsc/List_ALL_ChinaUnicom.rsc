@@ -389,6 +389,7 @@ add address=103.192.212.0/22 comment="" disabled=no list=List_ALL_ChinaUnicom
 add address=103.193.188.0/22 comment="" disabled=no list=List_ALL_ChinaUnicom
 add address=103.193.192.0/22 comment="" disabled=no list=List_ALL_ChinaUnicom
 add address=103.196.88.0/21 comment="" disabled=no list=List_ALL_ChinaUnicom
+add address=103.198.60.0/23 comment="" disabled=no list=List_ALL_ChinaUnicom
 add address=103.200.220.0/24 comment="" disabled=no list=List_ALL_ChinaUnicom
 add address=103.200.222.0/23 comment="" disabled=no list=List_ALL_ChinaUnicom
 add address=103.200.224.0/24 comment="" disabled=no list=List_ALL_ChinaUnicom

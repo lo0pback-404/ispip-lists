@@ -2,7 +2,7 @@
 add address=2001:4510:1480::/41 comment="" disabled=no list=List_ALL_ChinaUnicom
 add address=2001:4511:1480::/41 comment="" disabled=no list=List_ALL_ChinaUnicom
 add address=2400:5280:f803::/48 comment="" disabled=no list=List_ALL_ChinaUnicom
-add address=2400:79c0:1604::/48 comment="" disabled=no list=List_ALL_ChinaUnicom
+add address=2400:79c0:1604::/47 comment="" disabled=no list=List_ALL_ChinaUnicom
 add address=2400:89c0:1013::/48 comment="" disabled=no list=List_ALL_ChinaUnicom
 add address=2400:a860:2::/48 comment="" disabled=no list=List_ALL_ChinaUnicom
 add address=2400:b700::/48 comment="" disabled=no list=List_ALL_ChinaUnicom
@@ -602,6 +602,7 @@ add address=2408:8a00:e000::/35 comment="" disabled=no list=List_ALL_ChinaUnicom
 add address=2408:8a01::/36 comment="" disabled=no list=List_ALL_ChinaUnicom
 add address=2408:8a02:b110::/44 comment="" disabled=no list=List_ALL_ChinaUnicom
 add address=2408:8a02:b120::/44 comment="" disabled=no list=List_ALL_ChinaUnicom
+add address=2408:8a03:ef00::/40 comment="" disabled=no list=List_ALL_ChinaUnicom
 add address=2408:8a04:8000::/36 comment="" disabled=no list=List_ALL_ChinaUnicom
 add address=2408:8a04:e000::/40 comment="" disabled=no list=List_ALL_ChinaUnicom
 add address=2408:8a05:6000::/35 comment="" disabled=no list=List_ALL_ChinaUnicom
