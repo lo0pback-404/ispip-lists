@@ -646,7 +646,7 @@ add address=2602:f919:fee::/48 comment="" disabled=no list=List_Other_China
 add address=2602:f92a:1300::/44 comment="" disabled=no list=List_Other_China
 add address=2602:f92a:1310::/48 comment="" disabled=no list=List_Other_China
 add address=2602:f92a:1312::/48 comment="" disabled=no list=List_Other_China
-add address=2602:f92a:1322::/47 comment="" disabled=no list=List_Other_China
+add address=2602:f92a:1323::/48 comment="" disabled=no list=List_Other_China
 add address=2602:f92a:1324::/48 comment="" disabled=no list=List_Other_China
 add address=2602:f92a:1326::/48 comment="" disabled=no list=List_Other_China
 add address=2602:f92a:a460::/48 comment="" disabled=no list=List_Other_China
@@ -689,7 +689,7 @@ add address=2a06:a005:260::/43 comment="" disabled=no list=List_Other_China
 add address=2a06:a005:280::/43 comment="" disabled=no list=List_Other_China
 add address=2a06:a005:2a0::/44 comment="" disabled=no list=List_Other_China
 add address=2a06:de07:fa00::/39 comment="" disabled=no list=List_Other_China
-add address=2a07:4a04::/32 comment="" disabled=no list=List_Other_China
+add address=2a07:4a04::/31 comment="" disabled=no list=List_Other_China
 add address=2a09:17c4::/31 comment="" disabled=no list=List_Other_China
 add address=2a09:17c6::/32 comment="" disabled=no list=List_Other_China
 add address=2a09:3f00:4600::/39 comment="" disabled=no list=List_Other_China
@@ -897,6 +897,7 @@ add address=2a14:7580:ffee::/48 comment="" disabled=no list=List_Other_China
 add address=2a14:7580:fff3::/48 comment="" disabled=no list=List_Other_China
 add address=2a14:7583:e900::/48 comment="" disabled=no list=List_Other_China
 add address=2a14:7583:efe7::/48 comment="" disabled=no list=List_Other_China
+add address=2a14:7583:f411::/48 comment="" disabled=no list=List_Other_China
 add address=2a14:7583:f4f4::/48 comment="" disabled=no list=List_Other_China
 add address=2a14:7583:f701::/48 comment="" disabled=no list=List_Other_China
 add address=2a14:7583:f703::/48 comment="" disabled=no list=List_Other_China
