@@ -421,7 +421,8 @@ add address=2406:840:540::/48 comment="" disabled=no list=List_Other_China
 add address=2406:840:680::/47 comment="" disabled=no list=List_Other_China
 add address=2406:840:6c1::/48 comment="" disabled=no list=List_Other_China
 add address=2406:840:710::/48 comment="" disabled=no list=List_Other_China
-add address=2406:840:800::/46 comment="" disabled=no list=List_Other_China
+add address=2406:840:800::/48 comment="" disabled=no list=List_Other_China
+add address=2406:840:802::/47 comment="" disabled=no list=List_Other_China
 add address=2406:840:806::/48 comment="" disabled=no list=List_Other_China
 add address=2406:840:841::/48 comment="" disabled=no list=List_Other_China
 add address=2406:840:842::/48 comment="" disabled=no list=List_Other_China
@@ -646,7 +647,7 @@ add address=2602:f919:fee::/48 comment="" disabled=no list=List_Other_China
 add address=2602:f92a:1300::/44 comment="" disabled=no list=List_Other_China
 add address=2602:f92a:1310::/48 comment="" disabled=no list=List_Other_China
 add address=2602:f92a:1312::/48 comment="" disabled=no list=List_Other_China
-add address=2602:f92a:1323::/48 comment="" disabled=no list=List_Other_China
+add address=2602:f92a:1322::/47 comment="" disabled=no list=List_Other_China
 add address=2602:f92a:1324::/48 comment="" disabled=no list=List_Other_China
 add address=2602:f92a:1326::/48 comment="" disabled=no list=List_Other_China
 add address=2602:f92a:a460::/48 comment="" disabled=no list=List_Other_China
@@ -669,7 +670,6 @@ add address=2602:fbda:620::/48 comment="" disabled=no list=List_Other_China
 add address=2602:fbda:660::/44 comment="" disabled=no list=List_Other_China
 add address=2604:980:d005::/48 comment="" disabled=no list=List_Other_China
 add address=2620:57:4004::/47 comment="" disabled=no list=List_Other_China
-add address=2a03:5840:17a::/48 comment="" disabled=no list=List_Other_China
 add address=2a04:3e00::/29 comment="" disabled=no list=List_Other_China
 add address=2a05:1085::/32 comment="" disabled=no list=List_Other_China
 add address=2a05:1086::/33 comment="" disabled=no list=List_Other_China
@@ -710,7 +710,6 @@ add address=2a0a:d687:f004::/47 comment="" disabled=no list=List_Other_China
 add address=2a0a:d687:f007::/48 comment="" disabled=no list=List_Other_China
 add address=2a0a:d687:f008::/48 comment="" disabled=no list=List_Other_China
 add address=2a0b:2542:300::/40 comment="" disabled=no list=List_Other_China
-add address=2a0b:4340:97::/48 comment="" disabled=no list=List_Other_China
 add address=2a0b:4e07:230::/44 comment="" disabled=no list=List_Other_China
 add address=2a0b:a304::/30 comment="" disabled=no list=List_Other_China
 add address=2a0c:7880::/32 comment="" disabled=no list=List_Other_China
@@ -796,7 +795,7 @@ add address=2a0f:1cc5:4528::/46 comment="" disabled=no list=List_Other_China
 add address=2a0f:1cc5:4560::/44 comment="" disabled=no list=List_Other_China
 add address=2a0f:1cc5:45ff::/48 comment="" disabled=no list=List_Other_China
 add address=2a0f:1cc5:4600::/39 comment="" disabled=no list=List_Other_China
-add address=2a0f:1cc5:57d0::/44 comment="" disabled=no list=List_Other_China
+add address=2a0f:1cc5:57c0::/43 comment="" disabled=no list=List_Other_China
 add address=2a0f:1cc5:57e0::/44 comment="" disabled=no list=List_Other_China
 add address=2a0f:1cc5:57f9::/48 comment="" disabled=no list=List_Other_China
 add address=2a0f:1cc5:57fa::/47 comment="" disabled=no list=List_Other_China
@@ -842,7 +841,6 @@ add address=2a0f:6284:4c80::/43 comment="" disabled=no list=List_Other_China
 add address=2a0f:6284:4ca0::/44 comment="" disabled=no list=List_Other_China
 add address=2a0f:6284:4cc0::/43 comment="" disabled=no list=List_Other_China
 add address=2a0f:7304::/30 comment="" disabled=no list=List_Other_China
-add address=2a0f:85c1:bfe::/48 comment="" disabled=no list=List_Other_China
 add address=2a0f:9400:6110::/48 comment="" disabled=no list=List_Other_China
 add address=2a0f:a704::/30 comment="" disabled=no list=List_Other_China
 add address=2a10:ccc0:cc1::/48 comment="" disabled=no list=List_Other_China

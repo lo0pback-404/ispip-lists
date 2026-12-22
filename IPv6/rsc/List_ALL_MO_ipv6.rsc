@@ -35,7 +35,6 @@ add address=2400:9380:9cc0::/44 comment="" disabled=no list=List_ALL_MO
 add address=2400:9380:9dc0::/44 comment="" disabled=no list=List_ALL_MO
 add address=2400:9380:9ec0::/44 comment="" disabled=no list=List_ALL_MO
 add address=2400:9380:9fc0::/44 comment="" disabled=no list=List_ALL_MO
-add address=2400:aae0::/32 comment="" disabled=no list=List_ALL_MO
 add address=2401:20e0::/32 comment="" disabled=no list=List_ALL_MO
 add address=2401:3280:1000::/36 comment="" disabled=no list=List_ALL_MO
 add address=2401:3280:2000::/36 comment="" disabled=no list=List_ALL_MO
