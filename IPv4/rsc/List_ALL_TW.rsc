@@ -1096,7 +1096,8 @@ add address=220.136.0.0/13 comment="" disabled=no list=List_ALL_TW
 add address=220.157.112.0/20 comment="" disabled=no list=List_ALL_TW
 add address=220.158.228.0/22 comment="" disabled=no list=List_ALL_TW
 add address=220.228.0.0/15 comment="" disabled=no list=List_ALL_TW
-add address=220.232.180.0/22 comment="" disabled=no list=List_ALL_TW
+add address=220.232.180.0/24 comment="" disabled=no list=List_ALL_TW
+add address=220.232.182.0/23 comment="" disabled=no list=List_ALL_TW
 add address=221.120.0.0/20 comment="" disabled=no list=List_ALL_TW
 add address=221.120.19.0/24 comment="" disabled=no list=List_ALL_TW
 add address=221.120.20.0/23 comment="" disabled=no list=List_ALL_TW

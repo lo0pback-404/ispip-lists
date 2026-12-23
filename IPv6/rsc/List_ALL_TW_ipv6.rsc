@@ -194,6 +194,7 @@ add address=2406:48c0:1176::/47 comment="" disabled=no list=List_ALL_TW
 add address=2406:48c0:1189::/48 comment="" disabled=no list=List_ALL_TW
 add address=2406:bfc0::/32 comment="" disabled=no list=List_ALL_TW
 add address=2406:d040::/32 comment="" disabled=no list=List_ALL_TW
+add address=2406:d7c0:f000::/36 comment="" disabled=no list=List_ALL_TW
 add address=2406:e300::/32 comment="" disabled=no list=List_ALL_TW
 add address=2406:e5c0::/32 comment="" disabled=no list=List_ALL_TW
 add address=2406:ee40::/32 comment="" disabled=no list=List_ALL_TW
