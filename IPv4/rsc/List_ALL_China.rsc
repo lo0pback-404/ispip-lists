@@ -275,6 +275,7 @@ add address=43.109.208.0/20 comment="" disabled=no list=List_ALL_China
 add address=43.109.224.0/22 comment="" disabled=no list=List_ALL_China
 add address=43.109.228.0/23 comment="" disabled=no list=List_ALL_China
 add address=43.109.232.0/21 comment="" disabled=no list=List_ALL_China
+add address=43.109.240.0/24 comment="" disabled=no list=List_ALL_China
 add address=43.109.244.0/22 comment="" disabled=no list=List_ALL_China
 add address=43.116.128.0/20 comment="" disabled=no list=List_ALL_China
 add address=43.136.0.0/13 comment="" disabled=no list=List_ALL_China

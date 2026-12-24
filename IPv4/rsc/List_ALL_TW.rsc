@@ -744,8 +744,9 @@ add address=157.254.212.0/24 comment="" disabled=no list=List_ALL_TW
 add address=157.254.216.0/24 comment="" disabled=no list=List_ALL_TW
 add address=159.117.64.0/19 comment="" disabled=no list=List_ALL_TW
 add address=160.19.54.0/24 comment="" disabled=no list=List_ALL_TW
-add address=160.19.90.0/24 comment="" disabled=no list=List_ALL_TW
+add address=160.19.90.0/23 comment="" disabled=no list=List_ALL_TW
 add address=160.25.104.0/23 comment="" disabled=no list=List_ALL_TW
+add address=160.30.78.0/24 comment="" disabled=no list=List_ALL_TW
 add address=160.30.98.0/23 comment="" disabled=no list=List_ALL_TW
 add address=160.30.210.0/24 comment="" disabled=no list=List_ALL_TW
 add address=160.187.198.0/23 comment="" disabled=no list=List_ALL_TW
