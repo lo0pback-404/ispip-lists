@@ -152,7 +152,6 @@ add address=2408:8310::/30 comment="" disabled=no list=List_ALL_ChinaUnicom
 add address=2408:832a::/32 comment="" disabled=no list=List_ALL_ChinaUnicom
 add address=2408:832e::/31 comment="" disabled=no list=List_ALL_ChinaUnicom
 add address=2408:8330::/30 comment="" disabled=no list=List_ALL_ChinaUnicom
-add address=2408:8338::/32 comment="" disabled=no list=List_ALL_ChinaUnicom
 add address=2408:8340::/32 comment="" disabled=no list=List_ALL_ChinaUnicom
 add address=2408:8344::/30 comment="" disabled=no list=List_ALL_ChinaUnicom
 add address=2408:8348::/30 comment="" disabled=no list=List_ALL_ChinaUnicom

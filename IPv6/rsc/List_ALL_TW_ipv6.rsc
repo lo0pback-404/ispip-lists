@@ -69,7 +69,7 @@ add address=2401:af20:1a30::/48 comment="" disabled=no list=List_ALL_TW
 add address=2401:af20:1a3b::/48 comment="" disabled=no list=List_ALL_TW
 add address=2401:af20:1a3f::/48 comment="" disabled=no list=List_ALL_TW
 add address=2401:af20:1ad1::/48 comment="" disabled=no list=List_ALL_TW
-add address=2401:af20:1ad2::/47 comment="" disabled=no list=List_ALL_TW
+add address=2401:af20:1ad2::/48 comment="" disabled=no list=List_ALL_TW
 add address=2401:af20:1ad4::/46 comment="" disabled=no list=List_ALL_TW
 add address=2401:af20:1ad8::/46 comment="" disabled=no list=List_ALL_TW
 add address=2401:af20:1adc::/48 comment="" disabled=no list=List_ALL_TW
@@ -104,7 +104,6 @@ add address=2402:43e0:1000::/48 comment="" disabled=no list=List_ALL_TW
 add address=2402:4760::/43 comment="" disabled=no list=List_ALL_TW
 add address=2402:4900::/32 comment="" disabled=no list=List_ALL_TW
 add address=2402:4920::/32 comment="" disabled=no list=List_ALL_TW
-add address=2402:4d20::/48 comment="" disabled=no list=List_ALL_TW
 add address=2402:4de0::/47 comment="" disabled=no list=List_ALL_TW
 add address=2402:4de0:2::/48 comment="" disabled=no list=List_ALL_TW
 add address=2402:4f20::/32 comment="" disabled=no list=List_ALL_TW
@@ -217,7 +216,6 @@ add address=2407:4b00:ff04::/47 comment="" disabled=no list=List_ALL_TW
 add address=2407:4b00:ff06::/48 comment="" disabled=no list=List_ALL_TW
 add address=2407:4d00::/32 comment="" disabled=no list=List_ALL_TW
 add address=2407:7100::/32 comment="" disabled=no list=List_ALL_TW
-add address=2407:9240:3100::/44 comment="" disabled=no list=List_ALL_TW
 add address=2407:d240::/32 comment="" disabled=no list=List_ALL_TW
 add address=2602:f2dc:8b::/48 comment="" disabled=no list=List_ALL_TW
 add address=2602:f7a7:10::/48 comment="" disabled=no list=List_ALL_TW

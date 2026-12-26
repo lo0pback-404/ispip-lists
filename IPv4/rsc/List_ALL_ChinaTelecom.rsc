@@ -652,9 +652,6 @@ add address=106.112.0.0/12 comment="" disabled=no list=List_ALL_ChinaTelecom
 add address=106.224.0.0/14 comment="" disabled=no list=List_ALL_ChinaTelecom
 add address=106.228.0.0/15 comment="" disabled=no list=List_ALL_ChinaTelecom
 add address=106.230.0.0/16 comment="" disabled=no list=List_ALL_ChinaTelecom
-add address=110.40.13.0/24 comment="" disabled=no list=List_ALL_ChinaTelecom
-add address=110.40.14.0/23 comment="" disabled=no list=List_ALL_ChinaTelecom
-add address=110.40.16.0/24 comment="" disabled=no list=List_ALL_ChinaTelecom
 add address=110.42.0.0/17 comment="" disabled=no list=List_ALL_ChinaTelecom
 add address=110.43.32.0/19 comment="" disabled=no list=List_ALL_ChinaTelecom
 add address=110.43.64.0/19 comment="" disabled=no list=List_ALL_ChinaTelecom
