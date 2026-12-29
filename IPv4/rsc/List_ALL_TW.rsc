@@ -401,6 +401,7 @@ add address=103.160.86.0/23 comment="" disabled=no list=List_ALL_TW
 add address=103.160.220.0/23 comment="" disabled=no list=List_ALL_TW
 add address=103.160.226.0/23 comment="" disabled=no list=List_ALL_TW
 add address=103.161.6.0/24 comment="" disabled=no list=List_ALL_TW
+add address=103.161.79.0/24 comment="" disabled=no list=List_ALL_TW
 add address=103.161.90.0/23 comment="" disabled=no list=List_ALL_TW
 add address=103.162.84.0/23 comment="" disabled=no list=List_ALL_TW
 add address=103.164.130.0/23 comment="" disabled=no list=List_ALL_TW
@@ -943,7 +944,6 @@ add address=203.222.0.0/19 comment="" disabled=no list=List_ALL_TW
 add address=206.127.144.0/22 comment="" disabled=no list=List_ALL_TW
 add address=206.127.148.0/23 comment="" disabled=no list=List_ALL_TW
 add address=206.127.152.0/21 comment="" disabled=no list=List_ALL_TW
-add address=208.68.183.0/24 comment="" disabled=no list=List_ALL_TW
 add address=208.70.200.0/21 comment="" disabled=no list=List_ALL_TW
 add address=208.90.120.0/23 comment="" disabled=no list=List_ALL_TW
 add address=209.8.115.0/24 comment="" disabled=no list=List_ALL_TW
