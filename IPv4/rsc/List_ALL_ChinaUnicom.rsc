@@ -1114,10 +1114,7 @@ add address=211.90.128.0/18 comment="" disabled=no list=List_ALL_ChinaUnicom
 add address=211.90.192.0/20 comment="" disabled=no list=List_ALL_ChinaUnicom
 add address=211.90.216.0/21 comment="" disabled=no list=List_ALL_ChinaUnicom
 add address=211.90.224.0/19 comment="" disabled=no list=List_ALL_ChinaUnicom
-add address=211.91.0.0/18 comment="" disabled=no list=List_ALL_ChinaUnicom
-add address=211.91.64.0/19 comment="" disabled=no list=List_ALL_ChinaUnicom
-add address=211.91.96.0/20 comment="" disabled=no list=List_ALL_ChinaUnicom
-add address=211.91.120.0/21 comment="" disabled=no list=List_ALL_ChinaUnicom
+add address=211.91.0.0/17 comment="" disabled=no list=List_ALL_ChinaUnicom
 add address=211.91.128.0/18 comment="" disabled=no list=List_ALL_ChinaUnicom
 add address=211.91.216.0/21 comment="" disabled=no list=List_ALL_ChinaUnicom
 add address=211.91.224.0/19 comment="" disabled=no list=List_ALL_ChinaUnicom
