@@ -104,6 +104,7 @@ add address=2402:43e0:1000::/48 comment="" disabled=no list=List_ALL_TW
 add address=2402:4760::/43 comment="" disabled=no list=List_ALL_TW
 add address=2402:4900::/32 comment="" disabled=no list=List_ALL_TW
 add address=2402:4920::/32 comment="" disabled=no list=List_ALL_TW
+add address=2402:4d20::/48 comment="" disabled=no list=List_ALL_TW
 add address=2402:4de0::/47 comment="" disabled=no list=List_ALL_TW
 add address=2402:4de0:2::/48 comment="" disabled=no list=List_ALL_TW
 add address=2402:4f20::/32 comment="" disabled=no list=List_ALL_TW
